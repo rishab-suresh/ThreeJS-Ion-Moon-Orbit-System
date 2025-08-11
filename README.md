@@ -2,7 +2,6 @@
 
 This project is an interactive 3D space scene built from scratch using Three.js. It serves as a comprehensive demonstration of fundamental and advanced concepts in 3D web graphics, from basic scene setup to creating a modular application architecture.
 
-![placeholder for screenshot or gif of the scene](https://via.placeholder.com/800x450.png?text=Live+Scene+Screenshot)
 
 ---
 
